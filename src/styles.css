@@ -191,3 +191,6 @@ html { scroll-behavior: smooth; scroll-padding-top: 35px; } body { margin: 0; fo
 .collection-empty { grid-column:1/-1; border:1px solid var(--border); padding:35px; display:flex; justify-content:space-between; align-items:center; gap:20px; font-size:12px; }
 .collection-empty a { display:inline-flex; align-items:center; gap:8px; border-bottom:1px solid var(--foreground); padding-bottom:4px; white-space:nowrap; }
 @media(max-width:600px) { .collection-empty { flex-direction:column; align-items:flex-start; padding:25px; } .product-dialog>img { height:180px; } }
+
+aside#lovable-badge { display: none !important; }
+
